@@ -79,7 +79,7 @@ My_Spark/
 
 ![Java](https://img.shields.io/badge/Java-8%2B%20or%2011%2B-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)
-![Spark](https://img.shields.io/badge/Spark-4.0.1-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-4.1.1-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-Latest-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ```bash
@@ -93,7 +93,7 @@ python --version
 
 # Проверка Spark
 spark-submit --version
-# Должно быть: Spark 4.0.1
+# Должно быть: Spark 4.1.1
 ```
 
 ### Шаг 1: Клонирование репозитория
@@ -254,11 +254,11 @@ df = spark.read.csv("data.csv")
 
 ```bash
 # Windows
-SPARK_HOME=C:\spark\spark-4.0.1-bin-hadoop3
-HADOOP_HOME=C:\spark\spark-4.0.1-bin-hadoop3
+SPARK_HOME=C:\spark\spark-4.1.1-bin-hadoop3
+HADOOP_HOME=C:\spark\spark-4.1.1-bin-hadoop3
 
 # Linux/macOS
-SPARK_HOME=/opt/spark-4.0.1-bin-hadoop3
+SPARK_HOME=/opt/spark-4.1.1-bin-hadoop3
 PATH=$PATH:$SPARK_HOME/bin:$SPARK_HOME/sbin
 ```
 
